@@ -17,11 +17,11 @@ const HeroSection: React.FC = () => {
       ></div>
 
       <div className="container mx-auto px-6 content-wrapper">
-        <div className="grid md:grid-cols-2 gap-12 items-center">
-          
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+
           {/* Text Content */}
-          <div className="text-center md:text-left">
-            <h1 className="text-5xl md:text-7xl font-black uppercase font-montserrat tracking-tight text-white mb-6 animate-fade-in-down">
+          <div className="text-center md:text-left min-w-0">
+            <h1 className="text-4xl sm:text-5xl md:text-7xl break-words font-black uppercase font-montserrat tracking-tight text-white mb-6 animate-fade-in-down">
               KIẾN TẠO THU NHẬP 
               <span className="block text-gradient-primary mt-2">ĐỘT PHÁ TỪ AI</span>
             </h1>
@@ -45,7 +45,7 @@ const HeroSection: React.FC = () => {
             <div className="flex flex-col sm:flex-row flex-wrap items-center justify-center md:justify-start gap-3">
               <a 
                 href="#offer"
-                className="cta-button inline-block text-xl py-5 px-9 rounded-lg shadow-lg whitespace-nowrap shrink-0"
+                className="cta-button inline-block text-lg sm:text-xl py-4 sm:py-5 px-6 sm:px-9 rounded-lg shadow-lg text-center sm:whitespace-nowrap max-w-full"
               >
                 ĐĂNG KÝ HỌC VỚI ƯU ĐÃI 70%
               </a>
