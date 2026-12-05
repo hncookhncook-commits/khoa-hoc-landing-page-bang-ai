@@ -77,8 +77,8 @@ const OfferSection: React.FC = () => {
                         <div className="my-8">
                             <p className="text-gray-400 text-xl">Học phí gốc: <span className="line-through">10.000.000 VNĐ</span></p>
                             <p className="text-white text-2xl mt-2">Đầu tư chỉ:</p>
-                            <p className="font-black text-7xl md:text-8xl font-montserrat my-2 text-gradient-cta">
-                                3.000.000<span className="text-5xl align-top">VNĐ</span>
+                            <p className="font-black text-4xl sm:text-7xl md:text-8xl font-montserrat my-2 text-gradient-cta">
+                                3.000.000<span className="text-xl sm:text-5xl align-top">VNĐ</span>
                             </p>
                         </div>
                         
