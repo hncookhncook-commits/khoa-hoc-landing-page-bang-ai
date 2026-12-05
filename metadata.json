@@ -1,0 +1,6 @@
+{
+  "name": "Khóa học Landing Page bằng AI",
+  "description": "Một trang landing page cho khóa học 'Landing Page bằng AI' của chuyên gia Nguyễn Duy Thành (hncook), được thiết kế chuyên nghiệp, tập trung vào công nghệ và thúc đẩy đăng ký ngay lập tức.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
