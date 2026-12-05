@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Copy, Check, Share2, Phone } from 'lucide-react';
 
 const SHARED_APP_URL =
-  'https://ais-pre-g2qnagtk62gkdrcwdljejn-540172320108.asia-southeast1.run.app';
+  'https://khoa-hoc-landing-page-bang-ai.vercel.app';
 
 const Footer: React.FC = () => {
   const [copiedLink, setCopiedLink] = useState(false);
